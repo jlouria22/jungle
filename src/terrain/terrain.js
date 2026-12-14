@@ -79,5 +79,6 @@ export function createTerrain() {
     metalness: 0,
   });
   const terrainMesh = new THREE.Mesh(groundGeometry, groundMaterial);
+  terrainMesh.receiveShadow = true;
   return terrainMesh;
 }

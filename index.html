@@ -14,6 +14,24 @@
       id="game"
     ></div>
 
+    <p
+      class="counter hidden"
+      id="idol-counter"
+    >
+      Idols found:
+      <span id="found-count">0 / 10</span>
+    </p>
+
+    <div
+      class="compass hidden"
+      id="compass-bar"
+    >
+      <div
+        class="compass-strip"
+        id="compass-strip"
+      ></div>
+    </div>
+
     <section
       class="start-screen"
       id="start-screen"
@@ -21,7 +39,9 @@
       <div class="panel">
         <h1 class="title">Jungle Explorer</h1>
         <p class="text">
-          Walk the hills, cross the river, and look around the valley.
+          Explore the valley and find the glowing idols hidden
+          around the jungle. Wade shallow water, but deep water
+          will turn you back.
         </p>
         <ul class="control-list">
           <li>W A S D — Move</li>
@@ -29,6 +49,7 @@
           <li>Shift — Sprint</li>
           <li>Space — Jump</li>
           <li>Esc — Release the mouse</li>
+          <li>Walk into a glowing idol to collect it</li>
         </ul>
         <button
           class="start-button"

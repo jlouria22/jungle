@@ -27,6 +27,47 @@ body {
   display: block;
 }
 
+/* Overlays */
+
+.counter {
+  position: fixed;
+  top: 16px;
+  left: 16px;
+  z-index: 5;
+  margin: 0;
+  padding: 10px 16px;
+  border-radius: 999px;
+  background: rgba(18, 42, 24, 0.82);
+  font-weight: 700;
+}
+
+.compass {
+  position: fixed;
+  top: 16px;
+  left: 50%;
+  z-index: 5;
+  width: 280px;
+  height: 36px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: rgba(18, 42, 24, 0.82);
+  transform: translateX(-50%);
+}
+
+.compass-strip {
+  display: flex;
+  height: 100%;
+  will-change: transform;
+}
+
+.compass-tick {
+  flex: none;
+  width: 90px;
+  line-height: 36px;
+  text-align: center;
+  font-weight: 700;
+}
+
 /* Start screen */
 
 .start-screen {

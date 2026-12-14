@@ -1,7 +1,7 @@
 # Jungle Explorer
 
 A first-person jungle explorer built with Three.js and Vite.
-All textures and shapes are made in code, with no paid assets.
+All textures, shapes, and sounds are made in code, with no paid assets.
 
 ## Run
 
@@ -20,9 +20,10 @@ Then open the local address printed by Vite.
 - Space — Jump
 - Esc — Release the mouse and show the start screen
 
-## Stage 1
+## Exploring
 
-This stage includes the project setup, procedural terrain with a
-carved river and canvas ground texture, and first-person movement.
-Trees, rocks, fog, shadows, collectibles, collisions, the compass,
-and jungle sound arrive in later stages.
+- Find the 10 glowing idols hidden around the valley and walk
+  into them to collect them. The counter shows your progress.
+- The compass strip at the top shows which way you are facing.
+- Trees and rocks block walking. Shallow water slows you down,
+  and water deeper than knee height will turn you back.
